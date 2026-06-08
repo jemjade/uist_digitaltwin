@@ -1,0 +1,27 @@
+{
+  "source_claim": "Emergency purchase is required to avoid a 6-day production delay.",
+  "human_repair": "If substitute material M-1024-SUB is available, the delay may be reduced to less than 2 days.",
+  "bound_twin_objects": [
+    "Material:M-1024",
+    "Material:M-1024-SUB",
+    "ProductionOrder:PROD-800045"
+  ],
+  "repair_scope": "scenario-level",
+  "evidence_support": "substitute material availability table",
+  "simulation_impact": {
+    "delay_days": {
+      "before": 6,
+      "after": 2
+    },
+    "risk_level": {
+      "before": "High",
+      "after": "Medium"
+    },
+    "action": {
+      "before": "Emergency purchase",
+      "after": "Check substitute material first"
+    }
+  },
+  "feedback_object_type": "regression_test",
+  "governance_status": "needs_expert_review"
+}
